@@ -1,0 +1,18 @@
+MODUS ACADEMIA
+150 projetos práticos de Spring Boot
+
+COMO SUBIR
+1. Extraia o ZIP mantendo a pasta pdfs e os arquivos na mesma estrutura.
+2. Envie todo o conteúdo da pasta para o diretório da hospedagem que você quiser usar.
+3. Acesse o index.html via HTTPS e abra o Projeto 001 para conferir.
+
+Não requer build, banco de dados ou login. Busca e filtros funcionam no navegador.
+O progresso e o tema ficam no localStorage de cada navegador, sem sincronização.
+Os 150 PDFs estão no ZIP e carregam apenas ao serem abertos. Os botões de
+código-fonte apontam para os ZIPs originais no Drive (requerem internet e acesso aos links).
+Se a prévia do PDF não abrir no celular, use “Abrir PDF em outra aba”.
+
+ACESSO
+O pacote é estático e não faz autenticação. Em hospedagem pública, qualquer pessoa
+com o endereço da página ou de um PDF pode abri-lo. Noindex não impede acesso.
+Use uma hospedagem com controle de acesso se quiser limitar a entrada.

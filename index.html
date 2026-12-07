@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Biblioteca de projetos práticos de Spring Boot da Modus.">
+<title>150 Projetos Práticos de Spring Boot | Modus</title>
+<link rel="stylesheet" href="./style.css"><script defer src="./catalog.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<a href="#biblioteca" class="skip">Ir para a biblioteca</a>
+<header class="top"><div class="shell top-inner"><div class="brand"><span class="mark" aria-hidden="true">M</span><span>Modus Academia</span></div><button type="button" id="theme" aria-label="Alternar tema">Modo claro</button></div></header>
+<main class="shell">
+<section class="hero" aria-labelledby="title"><div class="hero-copy"><p class="eyebrow"><span class="dot"></span> COLEÇÃO PRÁTICA · JAVA</p><h1 id="title">150 projetos práticos<br>de <em>Spring Boot.</em></h1><p>Do primeiro endpoint a projetos de portfólio. Escolha sua trilha, abra o guia e pratique com o código.</p><div class="hero-actions"><button id="start" class="primary">Começar pelo projeto 001</button><a href="#biblioteca">Explorar biblioteca</a></div></div><div class="hero-aside" aria-label="Progresso de estudo"><div class="progress-label">SEU PROGRESSO</div><div id="progressText" class="progress-text">0 <span>/ 150 projetos</span></div><progress id="progress" max="150" value="0" aria-label="Projetos concluídos"></progress><small>Salvo neste navegador.</small></div></section>
+<section id="biblioteca" class="library" aria-labelledby="library-title">
+<div class="layout">
+<aside class="sidebar" aria-label="Trilhas de estudo"><div class="sidebar-head">Trilhas de estudo <span>10</span></div><nav id="tracks" aria-label="Filtrar por trilha"></nav></aside>
+<div class="content"><header class="section-head"><p class="eyebrow">BIBLIOTECA</p><h2 id="library-title">Todos os projetos</h2><p>Os guias e os arquivos de código estão juntos em cada projeto.</p></header>
+<div class="filters"><label class="search"><span class="sr">Buscar projeto</span><input id="search" type="search" placeholder="Buscar por nome, assunto ou número"></label><label><span class="sr">Filtrar por nível</span><select id="level"><option value="">Todos os níveis</option></select></label><label><span class="sr">Filtrar por progresso</span><select id="state"><option value="">Todo progresso</option><option value="todo">A estudar</option><option value="done">Concluídos</option></select></label></div>
+<p id="results" class="results" role="status"></p><div id="catalog"></div>
+</div></div></section>
+</main>
+<footer class="shell footer"><span>Modus Academia</span><span>150 projetos práticos · Spring Boot</span></footer>
+<dialog id="reader" aria-labelledby="readerTitle"><div class="reader-head"><div><p class="eyebrow" id="readerNumber"></p><h2 id="readerTitle"></h2></div><form method="dialog"><button class="close" aria-label="Fechar guia">×</button></form></div><div class="reader-actions"><a id="readerOpen" target="_blank" rel="noopener">Abrir PDF em outra aba</a><a id="readerSource" target="_blank" rel="noopener">Código-fonte</a><button type="button" id="readerComplete"></button></div><iframe id="readerFrame" title="Prévia do PDF" allowfullscreen></iframe></dialog>
+<noscript>Ative o JavaScript para usar a biblioteca.</noscript>
+</body>
+</html>
